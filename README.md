@@ -12,7 +12,7 @@
 <a href="https://github.com/chetan9130?tab=followers"><img src="https://img.shields.io/github/followers/chetan9130?style=flat-square&label=Followers&color=0891b2" alt="GitHub followers" /></a>
 <img src="https://img.shields.io/badge/Open_to-Collaborate-22c55e?style=flat-square" alt="Open to collaborate" />
 
-[About](#-whoami) · [Stack](#-stack) · [Projects](#-selected-work) · [Experience](#-experience) · [Stats](#-github-stats)
+[About](#-whoami) · [Stack](#-stack) · [Projects](#-selected-work) · [Experience](#-experience) · [Stats](#-github-stats) · [Contributions](#-contributions)
 
 </div>
 
@@ -112,6 +112,15 @@ Experiments exploring practical AI use cases and product ideas.<br/><br/>
 <p align="center">
   <img height="170" src="./profile/stats.svg" alt="GitHub statistics" />
   <img height="170" src="./profile/top-langs.svg" alt="Most used languages" />
+</p>
+
+## `$ contributions`
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+    <img width="100%" src="./profile/snake.svg" alt="Snake animation over my GitHub contribution graph" />
+  </picture>
 </p>
 
 ---

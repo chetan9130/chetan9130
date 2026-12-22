@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://raw.githubusercontent.com/chetan9130/chetan9130/main/assets/chetan-mark.svg" width="116" alt="CS monogram logo" />
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,45:111827,100:071a2b&height=210&section=header&text=CHETAN%20SONAWANE&fontSize=48&fontColor=E5F9FF&fontAlignY=42&desc=FULL-STACK%20ENGINEER%20%2F%2F%20AI%20BUILDER%20%2F%2F%20PRODUCT%20THINKER&descSize=13&descColor=22D3EE&descAlignY=65" alt="Chetan Sonawane - Full Stack Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=%3E+Building+digital+experiences...;%3E+Shipping+full-stack+products...;%3E+Exploring+AI+%26+cloud+technologies...;%3E+Turning+ideas+into+working+software." alt="Terminal-style typing animation" />
@@ -84,6 +86,8 @@ I build modern web applications from interface to infrastructure. My interests s
 <td width="50%" valign="top">
 
 #### 01 / MINUTES
+<img src="https://raw.githubusercontent.com/chetan9130/chetan9130/main/assets/minutes-cover.svg" width="100%" alt="Minutes project cover" />
+
 **AI-assisted browser IDE**
 
 A developer workspace concept combining code editing, terminal workflows, and AI-powered coding assistance.
@@ -96,6 +100,8 @@ A developer workspace concept combining code editing, terminal workflows, and AI
 <td width="50%" valign="top">
 
 #### 02 / OSCPETS
+<img src="https://raw.githubusercontent.com/chetan9130/chetan9130/main/assets/oscpets-cover.svg" width="100%" alt="OSCPETS project cover" />
+
 **Pet-care ecosystem**
 
 A platform concept connecting pet owners with pet services, adoption experiences, veterinary support, and marketplace features.
@@ -110,6 +116,8 @@ A platform concept connecting pet owners with pet services, adoption experiences
 <td width="50%" valign="top">
 
 #### 03 / ILOVEPETS
+<img src="https://raw.githubusercontent.com/chetan9130/chetan9130/main/assets/ilovepets-cover.svg" width="100%" alt="ILovePets project cover" />
+
 **Pet-focused web experience**
 
 A web project exploring useful digital experiences for the pet community.
@@ -120,6 +128,8 @@ A web project exploring useful digital experiences for the pet community.
 <td width="50%" valign="top">
 
 #### 04 / AI SAMURAI
+<img src="https://raw.githubusercontent.com/chetan9130/chetan9130/main/assets/ai-samurai-cover.svg" width="100%" alt="AI Samurai project cover" />
+
 **AI experimentation**
 
 An AI-focused project exploring practical applications and product ideas powered by artificial intelligence.
